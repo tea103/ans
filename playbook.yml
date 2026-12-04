@@ -1,0 +1,7 @@
+---
+- name: Universal Welcome Playbook
+  hosts: all
+  tasks:
+    - name: Print a greeting message
+      ansible.builtin.debug:
+        msg: "Hello World! Welcome to Ansible Automation."
