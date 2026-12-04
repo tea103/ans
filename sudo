@@ -1,0 +1,6 @@
+# Update Ubuntu
+sudo apt update
+# Install Ansible
+sudo apt install ansible -y
+# Execute practical
+ansible-playbook -i inventory.ini playbook.yml
